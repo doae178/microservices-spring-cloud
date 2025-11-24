@@ -1,0 +1,18 @@
+[submodule "eurekaserver"]
+	path = eurekaserver
+	url = https://github.com/doae178/eurekaserver.git
+[submodule "configserver"]
+	path = configserver
+	url = https://github.com/doae178/configserver.git
+[submodule "zuulgateway"]
+	path = zuulgateway
+	url = https://github.com/doae178/zuulgateway.git
+[submodule "microserviceproduits"]
+	path = microserviceproduits
+	url = https://github.com/doae178/microserviceproduits.git
+[submodule "gatewayservice"]
+	path = gatewayservice
+	url = https://github.com/doae178/gatewayservice.git
+[submodule "config-server-repo"]
+	path = config-server-repo
+	url = https://github.com/doae178/config-server-repo.git
